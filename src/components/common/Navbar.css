@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+.navbar {
+  background: linear-gradient(to right, #1C1C27, #2D2D3A);
+  border-bottom: 2px solid #8B5CF6;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.navbar-btn {
+  color: #E0E0E0;
+  background: #8B5CF6;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  transition: all 0.2s ease;
+}
+
+.navbar-btn:hover {
+  background: #7C3AED;
+  color: #FFFFFF;
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(139, 92, 246, 0.5);
+}
+
+.sidebar-icon {
+  color: #FFFFFF;
+}

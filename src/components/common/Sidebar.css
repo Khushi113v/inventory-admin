@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+.sidebar {
+  background: linear-gradient(to bottom, #1C1C27, #2D2D3A);
+  border-right: 2px solid #8B5CF6;
+  box-shadow: 2px 0 6px rgba(0, 0, 0, 0.3);
+  padding: 1rem;
+  transition: all 0.3s ease;
+  /* Remove h-screen, use min-h-screen and allow content height */
+  min-height: 100vh;
+  height: auto; /* Allows sidebar to grow with content */
+  overflow-y: auto; /* Enables scrolling if content overflows */
+}
+
+.sidebar-btn {
+  color: #E0E0E0;
+  background: #2D2D3A;
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  transition: all 0.2s ease;
+  width: 100%;
+  text-align: left;
+}
+
+.sidebar-btn:hover {
+  background: #8B5CF6;
+  color: #FFFFFF;
+  transform: scale(1.05);
+  box-shadow: 0 0 10px rgba(139, 92, 246, 0.5);
+}
+
+.sidebar-btn:hover .sidebar-icon {
+  color: #FFFFFF;
+}
+
+.sidebar-logout-btn {
+  background: #8B5CF6;
+  color: #FFFFFF;
+}
+
+.sidebar-logout-btn:hover {
+  background: #7C3AED;
+  box-shadow: 0 0 10px rgba(139, 92, 246, 0.5);
+}
+
+.sidebar-logout-btn .sidebar-icon {
+  color: #FFFFFF;
+}
+
+@media (max-width: 767px) {
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 40;
+    height: 100vh; 
+  }
+}

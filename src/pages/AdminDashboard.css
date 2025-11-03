@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+.dashboard-container {
+  background: linear-gradient(to bottom, #1C1C27, #2D2D3A);
+  border: 2px solid #8B5CF6;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.dashboard-card {
+  background: #2D2D3A;
+  border: 1px solid #8B5CF6;
+  border-radius: 0.375rem;
+  transition: all 0.2s ease;
+}
+
+.dashboard-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 10px rgba(139, 92, 246, 0.5);
+}
